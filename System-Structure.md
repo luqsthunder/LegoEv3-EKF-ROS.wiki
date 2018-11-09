@@ -6,4 +6,4 @@ Following image gives a broad vision of system, where:
 *  Colored ellipses are ROS nodes;
 *  Arrows indicate publish/subscribe data flows.
 
-![overview.svg](https://raw.githubusercontent.com/luqsthunder/LegoEv3-EKF-ROS/master/extras/overview.svg)
+![overview.png](https://raw.githubusercontent.com/luqsthunder/LegoEv3-EKF-ROS/master/extras/overview.png)
