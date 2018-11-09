@@ -39,4 +39,7 @@ After pairing via Bluetooth, use the following command:
 ```
 sudo sshfs -o  allow_other robot@ev3dev.local:/FOLDER/PATH/INSIDE/LEGO/ /FOLDER/PATH/INSIDE/HOST
 ```
-
+### Optional, Debug server gdb from pc(ros_master node) to EV3
+- need to add the steps
+- cgdb can be a option to a more human interface
+- clion can run gdb debug server for a more human interface than cgdb
